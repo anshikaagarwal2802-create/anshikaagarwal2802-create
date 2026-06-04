@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi there 👋, I'm Anshika Agarwal
 
-<!--
-**anshikaagarwal2802-create/anshikaagarwal2802-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Student
 
-Here are some ideas to get you started:
+💻 Passionate about Software Development, Data Structures & Algorithms, and Data Science.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning:
+
+* Full Stack Web Development
+* Data Science & Machine Learning
+* Advanced DSA for Placement Preparation
+
+🚀 Working on:
+
+* Building real-world Full Stack projects
+* Solving problems on LeetCode
+* Developing SaaS and AI-powered applications
+
+📈 Goals:
+
+* Secure top internship opportunities
+* Strengthen problem-solving skills
+* Build impactful products that solve real-world problems
+
+🛠️ Tech Stack:
+
+* Languages: C++, JavaScript, Python
+* Frontend: HTML, CSS, JavaScript, React
+* Backend: Node.js, Express.js
+* Database: MongoDB, MySQL
+* Tools: Git, GitHub, VS Code
+
+📫 Connect with me:
+
+* LinkedIn: www.linkedin.com/in/anshika-agarwal-a6435332a
+* Email: anshikaagarwal2802@gmail.com
+
+⚡ Fun Fact:
+I enjoy turning ideas into projects and continuously challenging myself with new technologies.
